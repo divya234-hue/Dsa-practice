@@ -1,0 +1,15 @@
+arr = [1,2,3,4,5]
+target = 4
+def two_sum(arr,target):#function define
+    left = 0
+    right = len(arr)-1
+    while left < right:
+        total = arr[left] + arr [right]
+        if total == target:
+            return [left,right]
+        elif total < target:
+            left = left+1
+        else:
+            right = right-1
+    return []
+print(two_sum(arr,target))#function call
