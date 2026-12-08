@@ -8,9 +8,6 @@ This repository contains my solutions to DSA problems as I learn and improve my 
 - Understand core data structures and algorithms.
 - Practice writing clean and optimized code.
 - Improve time and space complexity analysis.
-
-
-
 ## 📚 Topics Covered
 
 - Arrays
